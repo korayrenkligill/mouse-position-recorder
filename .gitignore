@@ -1,0 +1,10 @@
+.chrome-profile/
+recordings/*.mp4
+scenes/*.json
+settings.json
+__pycache__/
+.venv/
+
+dist/
+build/
+*.iconset/
